@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'org.enzorojas.testing'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'org.enzorojas.testing'
+        minSdk 15
+        targetSdk 15
+        versionCode 1
+        versionName '1.0'
+    }
+}

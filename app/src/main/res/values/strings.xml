@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Android Testing</string>
+    <string name="welcome_message">¡Hola Android!</string>
+</resources>

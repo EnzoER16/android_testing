@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Archivos locales de configuración
+local.properties
+.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Archivos temporales de Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos compilados
+*.apk
+*.aab
+*.class
